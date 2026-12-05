@@ -70,18 +70,6 @@ a:hover, a:focus-visible {
   max-width: 160px;
 }
 
-/* Shown only while assets/logo.png is missing */
-.logo-placeholder {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  border: 1px solid var(--rule);
-  font-size: 11px;
-  color: #888888;
-}
-
 .brand-name {
   color: var(--red);
   font-size: 20px;
